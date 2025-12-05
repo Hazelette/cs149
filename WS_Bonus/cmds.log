@@ -1,0 +1,14 @@
+ 2307  cd CS149/
+ 2308  git clonegit@github.com:Hazelette/cs149.git
+ 2309  git clone git@github.com:Hazelette/cs149.git
+ 2310  cd cs149
+ 2311  touch newfile.txt
+ 2312  git add .
+ 2313  git commit -m "adding a new file to commit"
+ 2314  mkdir
+ 2315  mkdir WS_Bonus
+ 2316  cd WS_Bonus/
+ 2317  git add .
+ 2318  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 2319  ls -latr
+ 2320  history > cmds.log

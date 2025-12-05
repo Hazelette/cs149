@@ -1,0 +1,49 @@
+
+ 2308  git clonegit@github.com:Hazelette/cs149.git
+ 2309  git clone git@github.com:Hazelette/cs149.git
+ 2310  cd cs149
+ 2311  touch newfile.txt
+ 2312  git add .
+ 2313  git commit -m "adding a new file to commit"
+ 2314  mkdir
+ 2315  mkdir WS_Bonus
+ 2316  cd WS_Bonus/
+ 2317  git add .
+ 2318  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 2319  ls -latr
+ 2320  history > cmds.log
+ 2321  git add cmds.log *.c
+ 2322  code .
+ 2323  sudo apt-get install git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
+ 2324  cd ~
+ 2325  git clone git://g.csail.mit.edu/xv6-labs-2023
+ 2326  cd xv6-labs-2023/
+ 2327  ls
+ 2328  code .
+ 2329  make qemu
+ 2330  riscv64-unknown-elf-gcc    -c -o kernel/entry.o kernel/entry.S
+ 2331  riscv64-unknown-elf-gcc -Wall -Werror -O -fno-omit-frame-pointer -ggdb -DSOL_UTIL -MD -mcmodel=medany -ffreestanding -fno-common -nostdlib -mno-relax -I. -fno-stack-protector -fno-pie -no-pie   -c -o kernel/start.o kernel/start.c
+ 2332  ...
+ 2333  riscv64-unknown-elf-ld -z max-page-size=4096 -N -e main -Ttext 0 -o user/_zombie user/zombie.o user/ulib.o user/usys.o user/printf.o user/umalloc.o
+ 2334  riscv64-unknown-elf-objdump -S user/_zombie > user/zombie.asm
+ 2335  riscv64-unknown-elf-objdump -t user/_zombie | sed '1,/SYMBOL TABLE/d; s/ .* / /; /^$/d' > user/zombie.sym
+ 2336  mkfs/mkfs fs.img README  user/xargstest.sh user/_cat user/_echo user/_forktest user/_grep user/_init user/_kill user/_ln user/_ls user/_mkdir user/_rm user/_sh user/_stressfs user/_usertests user/_grind user/_wc user/_zombie
+ 2337  nmeta 46 (boot, super, log blocks 30 inode blocks 13, bitmap blocks 1) blocks 954 total 1000
+ 2338  balloc: first 591 blocks have been allocated
+ 2339  balloc: write bitmap block at sector 45
+ 2340  qemu-system-riscv64 -machine virt -bios none -kernel kernel/kernel -m 128M -smp 3 -nographic -drive file=fs.img,if=none,format=raw,id=x0 -device virtio-blk-device,drive=x0,bus=virtio-mmio-bus.0
+ 2341  sudo apt install qemu-system-misc
+ 2342  make qemu
+ 2343  ls
+ 2344  sudo apt update
+ 2345  sudo apt install gcc-riscv64-unknown-elf binutils-riscv64-unknown-elf
+ 2346  riscv64-unknown-elf-gcc --version
+ 2347  make clean
+ 2348  make qemu
+ 2349  ls user
+ 2350  git remote add origin git@github.com:Hazelette/cs149.git
+ 2351  nano user/sleep.c
+ 2352  ls
+ 2353  make clean
+ 2354  make qemu
+ 2355  history > worksheet1.log
